@@ -1,0 +1,203 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* BODY */
+body{
+    display:flex;
+    min-height:100vh;
+    background:#f1f5f9;
+}
+
+body.home-page{
+    min-height:100vh;
+    background:
+        radial-gradient(circle at top left,#041646,transparent 100%),
+        linear-gradient(500deg,#0c0929e5,#001135);
+    color:#fff;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:280px;
+    background:#111827;
+    color:white;
+    padding:20px;
+    position:fixed;
+    height:100vh;
+    overflow-y:auto;
+}
+
+.logo{text-align:center;margin-bottom:25px;}
+.logo-image{width:180px;height:auto;}
+
+.sidebar button{
+    width:100%;
+    border:none;
+    background:#1f2937;
+    color:white;
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+    text-align:left;
+}
+
+.sidebar button:hover{background:#2563eb;}
+
+/* MAIN */
+main{
+    flex:1;
+    margin-left:280px;
+    padding:30px;
+}
+
+h1{margin-bottom:25px;}
+h2{margin-bottom:15px;}
+h3{margin-bottom:8px;}
+
+/* DASHBOARD */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    min-height:180px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.card h3{color:#64748b;font-size:18px;}
+.card p{
+    font-size:40px;
+    font-weight:bold;
+    color:#2563eb;
+    margin-top:20px;
+}
+
+#dashboard>.card{
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:white;
+}
+
+#dashboard>.card h3{color:#dbeafe;}
+#dashboard>.card p{color:white;}
+
+/* FORMULÁRIOS */
+input,select{
+    width:100%;
+    padding:12px;
+    border:1px solid #cbd5e1;
+    border-radius:10px;
+    margin-bottom:12px;
+}
+
+input:focus,select:focus{
+    outline:none;
+    border-color:#2563eb;
+}
+
+main button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+main button:hover{background:#1d4ed8;}
+
+/* LISTAS */
+.item{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-top:15px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.item p{color:#475569;}
+
+/* OUTROS */
+.estoque-baixo{color:#dc2626;font-weight:bold;}
+.escondida{display:none;}
+
+.top-back-bar{
+    position:fixed;
+    top:15px;
+    right:20px;
+    z-index:999;
+}
+
+.top-back-button{
+    background:#2563eb;
+    color:white;
+    padding:10px 15px;
+    border-radius:10px;
+    text-decoration:none;
+}
+
+/* HOME */
+.container-main.home-page{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.cards-grid{
+    width:100%;
+    max-width:900px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.nav-item{
+    width:100%;
+    background:#475569;
+    color:white;
+    border:none;
+    border-radius:12px;
+    padding:15px;
+}
+
+.nav-item-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+    body{flex-direction:column;}
+
+    .sidebar{
+        width:100%;
+        height:auto;
+        position:relative;
+    }
+
+    main{
+        margin-left:0;
+        padding:15px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .logo-image{
+        width:140px;
+    }
+}

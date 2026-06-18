@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OficinaTech - Sistema de Gestão</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+</head>
+
+<body class="home-page">
+    <!-- Logo Section -->
+    <div class="logo-section" aria-hidden="false">
+        <img src="../img/logo.png" alt="Logo OficinaTech" class="logo-image">
+        <h1 class="site-title">OficinaTech</h1>
+        <p class="site-subtitle">Sistema de gestão para oficinas — cadastre clientes, veículos e ordens de serviço</p>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container-main home-page">
+        <section class="cards-section">
+            <h2 class="cards-title">Selecione uma área para acessar</h2>
+
+            <div class="cards-grid">
+                <!-- Dashboard -->
+                <button class="nav-item" onclick="navegarPara('../PaginaPrincipal/index.html')">
+                    <div class="nav-item-content">
+                        <div class="nav-item-icon dashboard-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="nav-item-text">
+                            <h3>Dashboard</h3>
+                            <p>Visualize métricas e estatísticas em tempo real</p>
+                        </div>
+                        <div class="nav-item-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </button>
+
+                <!-- Clientes -->
+                <button class="nav-item" onclick="navegarPara('../PaginaPrincipal/index.html?secao=clientes')">
+                    <div class="nav-item-content">
+                        <div class="nav-item-icon clientes-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="nav-item-text">
+                            <h3>Clientes</h3>
+                            <p>Gerencie informações e histórico de clientes</p>
+                        </div>
+                        <div class="nav-item-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </button>
+
+                <!-- Veículos -->
+                <button class="nav-item" onclick="navegarPara('../PaginaPrincipal/index.html?secao=veiculos')">
+                    <div class="nav-item-content">
+                        <div class="nav-item-icon veiculos-icon">
+                            <i class="fas fa-car-side"></i>
+                        </div>
+                        <div class="nav-item-text">
+                            <h3>Veículos</h3>
+                            <p>Controle o cadastro e histórico de veículos</p>
+                        </div>
+                        <div class="nav-item-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </button>
+
+                <!-- Ordens de Serviço -->
+                <button class="nav-item" onclick="navegarPara('../PaginaPrincipal/index.html?secao=ordens')">
+                    <div class="nav-item-content">
+                        <div class="nav-item-icon ordens-icon">
+                            <i class="fas fa-file-invoice"></i>
+                        </div>
+                        <div class="nav-item-text">
+                            <h3>Ordens de Serviço</h3>
+                            <p>Organize e acompanhe as ordens em andamento</p>
+                        </div>
+                        <div class="nav-item-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </button>
+
+                <!-- Peças -->
+                <button class="nav-item" onclick="navegarPara('../PaginaPrincipal/index.html?secao=pecas')">
+                    <div class="nav-item-content">
+                        <div class="nav-item-icon pecas-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <div class="nav-item-text">
+                            <h3>Peças</h3>
+                            <p>Gerencie o estoque e inventário de peças</p>
+                        </div>
+                        <div class="nav-item-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </button>
+
+                <!-- Histórico -->
+                <button class="nav-item" onclick="navegarPara('../PaginaPrincipal/index.html?secao=historico')">
+                    <div class="nav-item-content">
+                        <div class="nav-item-icon historico-icon">
+                            <i class="fas fa-clock-rotate-left"></i>
+                        </div>
+                        <div class="nav-item-text">
+                            <h3>Histórico</h3>
+                            <p>Consulte o histórico completo de serviços</p>
+                        </div>
+                        <div class="nav-item-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function navegarPara(pagina) {
+            window.location.href = pagina;
+        }
+    </script>
+</body>
+
+</html>
